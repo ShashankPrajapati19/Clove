@@ -1,0 +1,5 @@
+{"$$indexCreated":{"fieldName":"email","unique":true,"sparse":true}}
+{"$$indexCreated":{"fieldName":"phone","unique":true,"sparse":true}}
+{"$$indexCreated":{"fieldName":"email","sparse":true,"unique":true}}
+{"$$indexCreated":{"fieldName":"phone","sparse":true,"unique":true}}
+{"email":"kakuverma385@gmail.com","provider":"email","passwordHash":"$2b$12$YZaErpadKSGadVCJzrUTd.fg2/SlIiWi2q/Swszu.j.Dn7IgV1ujS","isActive":true,"createdAt":1777011098465,"updatedAt":1777011098465,"_id":"3RntfJTEOiWz9oCY"}
